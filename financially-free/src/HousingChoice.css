@@ -1,0 +1,126 @@
+
+.housing-screen {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'DM Sans', sans-serif;
+  background: radial-gradient(ellipse at bottom right, #1e3350 0%, #0d1b2a 70%);
+}
+
+.housing-card {
+  width: 100%;
+  flex: 1;
+  min-height: 100vh;
+  background: #162840;
+  padding: 56px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  animation: fadeUp 0.4s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.housing-round-tag {
+  font-family: 'Syne', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f5a623;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+}
+
+.housing-title {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  color: #f9f7f2;
+  margin-bottom: 6px;
+}
+
+.housing-player {
+  font-size: 14px;
+  color: rgba(249, 247, 242, 0.5);
+  margin-bottom: 10px;
+}
+
+.housing-warning {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(245, 166, 35, 0.1);
+  border: 1px solid rgba(245, 166, 35, 0.3);
+  color: #f5a623;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-bottom: 36px;
+  width: fit-content;
+}
+
+.housing-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.housing-option {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(245, 166, 35, 0.12);
+  border-radius: 20px;
+  padding: 32px 24px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+  transition: all 0.2s ease;
+  color: #f9f7f2;
+}
+
+.housing-option:hover {
+  background: rgba(245, 166, 35, 0.1);
+  border-color: #f5a623;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(245, 166, 35, 0.15);
+}
+
+.housing-option-icon { font-size: 36px; line-height: 1; }
+
+.housing-option-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f9f7f2;
+  line-height: 1.3;
+}
+
+.housing-option-cost {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #f5a623;
+}
+
+.housing-option-note {
+  font-size: 12px;
+  color: rgba(249, 247, 242, 0.4);
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .housing-card { padding: 40px 36px; }
+  .housing-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .housing-card { padding: 32px 20px; }
+  .housing-grid { grid-template-columns: 1fr; }
+}
